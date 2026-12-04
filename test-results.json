@@ -12,24 +12,24 @@
     "maxFailures": 0,
     "metadata": {
       "ci": {
-        "commitHref": "https://github.com/aydinserbest/claude-routines/commit/f9f38f9c9366b3cab75e9f53080f72fbde296cda",
-        "commitHash": "f9f38f9c9366b3cab75e9f53080f72fbde296cda",
-        "buildHref": "https://github.com/aydinserbest/claude-routines/actions/runs/47095665079"
+        "commitHref": "https://github.com/aydinserbest/claude-routines/commit/400270c54d2c2fa9f05a70f7b73fa79c79cf9409",
+        "commitHash": "400270c54d2c2fa9f05a70f7b73fa79c79cf9409",
+        "buildHref": "https://github.com/aydinserbest/claude-routines/actions/runs/47391806058"
       },
       "gitCommit": {
-        "shortHash": "f9f38f9",
-        "hash": "f9f38f9c9366b3cab75e9f53080f72fbde296cda",
-        "subject": "ci: test results 2026-12-01",
-        "body": "ci: test results 2026-12-01\n",
+        "shortHash": "400270c",
+        "hash": "400270c54d2c2fa9f05a70f7b73fa79c79cf9409",
+        "subject": "ci: test results 2026-12-03",
+        "body": "ci: test results 2026-12-03\n",
         "author": {
           "name": "github-actions[bot]",
           "email": "github-actions[bot]@users.noreply.github.com",
-          "time": 1796117053000
+          "time": 1796297115000
         },
         "committer": {
           "name": "github-actions[bot]",
           "email": "github-actions[bot]@users.noreply.github.com",
-          "time": 1796117053000
+          "time": 1796297115000
         },
         "branch": "master"
       },
@@ -43,24 +43,24 @@
         "retries": 2,
         "metadata": {
           "ci": {
-            "commitHref": "https://github.com/aydinserbest/claude-routines/commit/f9f38f9c9366b3cab75e9f53080f72fbde296cda",
-            "commitHash": "f9f38f9c9366b3cab75e9f53080f72fbde296cda",
-            "buildHref": "https://github.com/aydinserbest/claude-routines/actions/runs/47095665079"
+            "commitHref": "https://github.com/aydinserbest/claude-routines/commit/400270c54d2c2fa9f05a70f7b73fa79c79cf9409",
+            "commitHash": "400270c54d2c2fa9f05a70f7b73fa79c79cf9409",
+            "buildHref": "https://github.com/aydinserbest/claude-routines/actions/runs/47391806058"
           },
           "gitCommit": {
-            "shortHash": "f9f38f9",
-            "hash": "f9f38f9c9366b3cab75e9f53080f72fbde296cda",
-            "subject": "ci: test results 2026-12-01",
-            "body": "ci: test results 2026-12-01\n",
+            "shortHash": "400270c",
+            "hash": "400270c54d2c2fa9f05a70f7b73fa79c79cf9409",
+            "subject": "ci: test results 2026-12-03",
+            "body": "ci: test results 2026-12-03\n",
             "author": {
               "name": "github-actions[bot]",
               "email": "github-actions[bot]@users.noreply.github.com",
-              "time": 1796117053000
+              "time": 1796297115000
             },
             "committer": {
               "name": "github-actions[bot]",
               "email": "github-actions[bot]@users.noreply.github.com",
-              "time": 1796117053000
+              "time": 1796297115000
             },
             "branch": "master"
           },
@@ -81,24 +81,24 @@
         "retries": 2,
         "metadata": {
           "ci": {
-            "commitHref": "https://github.com/aydinserbest/claude-routines/commit/f9f38f9c9366b3cab75e9f53080f72fbde296cda",
-            "commitHash": "f9f38f9c9366b3cab75e9f53080f72fbde296cda",
-            "buildHref": "https://github.com/aydinserbest/claude-routines/actions/runs/47095665079"
+            "commitHref": "https://github.com/aydinserbest/claude-routines/commit/400270c54d2c2fa9f05a70f7b73fa79c79cf9409",
+            "commitHash": "400270c54d2c2fa9f05a70f7b73fa79c79cf9409",
+            "buildHref": "https://github.com/aydinserbest/claude-routines/actions/runs/47391806058"
           },
           "gitCommit": {
-            "shortHash": "f9f38f9",
-            "hash": "f9f38f9c9366b3cab75e9f53080f72fbde296cda",
-            "subject": "ci: test results 2026-12-01",
-            "body": "ci: test results 2026-12-01\n",
+            "shortHash": "400270c",
+            "hash": "400270c54d2c2fa9f05a70f7b73fa79c79cf9409",
+            "subject": "ci: test results 2026-12-03",
+            "body": "ci: test results 2026-12-03\n",
             "author": {
               "name": "github-actions[bot]",
               "email": "github-actions[bot]@users.noreply.github.com",
-              "time": 1796117053000
+              "time": 1796297115000
             },
             "committer": {
               "name": "github-actions[bot]",
               "email": "github-actions[bot]@users.noreply.github.com",
-              "time": 1796117053000
+              "time": 1796297115000
             },
             "branch": "master"
           },
@@ -119,24 +119,24 @@
         "retries": 2,
         "metadata": {
           "ci": {
-            "commitHref": "https://github.com/aydinserbest/claude-routines/commit/f9f38f9c9366b3cab75e9f53080f72fbde296cda",
-            "commitHash": "f9f38f9c9366b3cab75e9f53080f72fbde296cda",
-            "buildHref": "https://github.com/aydinserbest/claude-routines/actions/runs/47095665079"
+            "commitHref": "https://github.com/aydinserbest/claude-routines/commit/400270c54d2c2fa9f05a70f7b73fa79c79cf9409",
+            "commitHash": "400270c54d2c2fa9f05a70f7b73fa79c79cf9409",
+            "buildHref": "https://github.com/aydinserbest/claude-routines/actions/runs/47391806058"
           },
           "gitCommit": {
-            "shortHash": "f9f38f9",
-            "hash": "f9f38f9c9366b3cab75e9f53080f72fbde296cda",
-            "subject": "ci: test results 2026-12-01",
-            "body": "ci: test results 2026-12-01\n",
+            "shortHash": "400270c",
+            "hash": "400270c54d2c2fa9f05a70f7b73fa79c79cf9409",
+            "subject": "ci: test results 2026-12-03",
+            "body": "ci: test results 2026-12-03\n",
             "author": {
               "name": "github-actions[bot]",
               "email": "github-actions[bot]@users.noreply.github.com",
-              "time": 1796117053000
+              "time": 1796297115000
             },
             "committer": {
               "name": "github-actions[bot]",
               "email": "github-actions[bot]@users.noreply.github.com",
-              "time": 1796117053000
+              "time": 1796297115000
             },
             "branch": "master"
           },
@@ -220,7 +220,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-03T11:25:02.037Z",
+                      "startTime": "2026-12-04T17:53:29.592Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -247,7 +247,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 1,
-                      "startTime": "2026-12-03T11:25:02.487Z",
+                      "startTime": "2026-12-04T17:53:30.055Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -279,7 +279,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 2,
-                      "startTime": "2026-12-03T11:25:02.954Z",
+                      "startTime": "2026-12-04T17:53:30.527Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -327,7 +327,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-03T11:25:03.413Z",
+                      "startTime": "2026-12-04T17:53:30.992Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -354,7 +354,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 1,
-                      "startTime": "2026-12-03T11:25:03.870Z",
+                      "startTime": "2026-12-04T17:53:31.477Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -386,7 +386,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 2,
-                      "startTime": "2026-12-03T11:25:04.333Z",
+                      "startTime": "2026-12-04T17:53:31.946Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -434,7 +434,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-03T11:25:04.805Z",
+                      "startTime": "2026-12-04T17:53:32.406Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -461,7 +461,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 1,
-                      "startTime": "2026-12-03T11:25:05.271Z",
+                      "startTime": "2026-12-04T17:53:32.874Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -493,7 +493,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 2,
-                      "startTime": "2026-12-03T11:25:05.737Z",
+                      "startTime": "2026-12-04T17:53:33.354Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -541,7 +541,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-03T11:25:06.200Z",
+                      "startTime": "2026-12-04T17:53:33.823Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -568,7 +568,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 1,
-                      "startTime": "2026-12-03T11:25:06.653Z",
+                      "startTime": "2026-12-04T17:53:34.297Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -600,7 +600,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 2,
-                      "startTime": "2026-12-03T11:25:07.117Z",
+                      "startTime": "2026-12-04T17:53:34.775Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -635,7 +635,7 @@
                       "workerIndex": 12,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 3,
+                      "duration": 2,
                       "error": {
                         "message": "Error: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/firefox-1522/firefox/firefox\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
                         "stack": "Error: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/firefox-1522/firefox/firefox\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
@@ -648,7 +648,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-03T11:25:07.583Z",
+                      "startTime": "2026-12-04T17:53:35.233Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -675,7 +675,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 1,
-                      "startTime": "2026-12-03T11:25:08.039Z",
+                      "startTime": "2026-12-04T17:53:35.714Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -707,7 +707,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 2,
-                      "startTime": "2026-12-03T11:25:08.501Z",
+                      "startTime": "2026-12-04T17:53:36.202Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -755,7 +755,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-03T11:25:08.966Z",
+                      "startTime": "2026-12-04T17:53:36.693Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -782,7 +782,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 1,
-                      "startTime": "2026-12-03T11:25:09.446Z",
+                      "startTime": "2026-12-04T17:53:37.166Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -801,7 +801,7 @@
                       "workerIndex": 17,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 3,
+                      "duration": 2,
                       "error": {
                         "message": "Error: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/firefox-1522/firefox/firefox\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
                         "stack": "Error: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/firefox-1522/firefox/firefox\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
@@ -814,7 +814,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 2,
-                      "startTime": "2026-12-03T11:25:09.917Z",
+                      "startTime": "2026-12-04T17:53:37.692Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -849,7 +849,7 @@
                       "workerIndex": 18,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 2,
+                      "duration": 3,
                       "error": {
                         "message": "Error: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/webkit-2287/pw_run.sh\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
                         "stack": "Error: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/webkit-2287/pw_run.sh\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
@@ -862,7 +862,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-03T11:25:10.398Z",
+                      "startTime": "2026-12-04T17:53:38.172Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -889,7 +889,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 1,
-                      "startTime": "2026-12-03T11:25:10.858Z",
+                      "startTime": "2026-12-04T17:53:38.650Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -921,7 +921,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 2,
-                      "startTime": "2026-12-03T11:25:11.335Z",
+                      "startTime": "2026-12-04T17:53:39.124Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -969,7 +969,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-03T11:25:11.798Z",
+                      "startTime": "2026-12-04T17:53:39.609Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -996,7 +996,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 1,
-                      "startTime": "2026-12-03T11:25:12.264Z",
+                      "startTime": "2026-12-04T17:53:40.079Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -1028,7 +1028,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 2,
-                      "startTime": "2026-12-03T11:25:12.735Z",
+                      "startTime": "2026-12-04T17:53:40.557Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -1076,7 +1076,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-03T11:25:13.195Z",
+                      "startTime": "2026-12-04T17:53:41.024Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -1103,7 +1103,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 1,
-                      "startTime": "2026-12-03T11:25:13.659Z",
+                      "startTime": "2026-12-04T17:53:41.503Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -1135,7 +1135,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 2,
-                      "startTime": "2026-12-03T11:25:14.130Z",
+                      "startTime": "2026-12-04T17:53:41.977Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -1161,8 +1161,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-03T11:25:01.594Z",
-    "duration": 12617.679,
+    "startTime": "2026-12-04T17:53:29.146Z",
+    "duration": 12901.190999999999,
     "expected": 0,
     "skipped": 0,
     "unexpected": 9,
