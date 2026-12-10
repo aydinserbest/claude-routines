@@ -12,24 +12,24 @@
     "maxFailures": 0,
     "metadata": {
       "ci": {
-        "commitHref": "https://github.com/aydinserbest/claude-routines/commit/00547019ed736a505bbcce8941cdd7a1bd8a1365",
-        "commitHash": "00547019ed736a505bbcce8941cdd7a1bd8a1365",
-        "buildHref": "https://github.com/aydinserbest/claude-routines/actions/runs/48163499545"
+        "commitHref": "https://github.com/aydinserbest/claude-routines/commit/19d2365874a2faf26e75f4f1b09a8432f362f91d",
+        "commitHash": "19d2365874a2faf26e75f4f1b09a8432f362f91d",
+        "buildHref": "https://github.com/aydinserbest/claude-routines/actions/runs/48435686750"
       },
       "gitCommit": {
-        "shortHash": "0054701",
-        "hash": "00547019ed736a505bbcce8941cdd7a1bd8a1365",
-        "subject": "ci: test results 2026-12-07",
-        "body": "ci: test results 2026-12-07\n",
+        "shortHash": "19d2365",
+        "hash": "19d2365874a2faf26e75f4f1b09a8432f362f91d",
+        "subject": "ci: test results 2026-12-08",
+        "body": "ci: test results 2026-12-08\n",
         "author": {
           "name": "github-actions[bot]",
           "email": "github-actions[bot]@users.noreply.github.com",
-          "time": 1796683579000
+          "time": 1796764683000
         },
         "committer": {
           "name": "github-actions[bot]",
           "email": "github-actions[bot]@users.noreply.github.com",
-          "time": 1796683579000
+          "time": 1796764683000
         },
         "branch": "master"
       },
@@ -43,24 +43,24 @@
         "retries": 2,
         "metadata": {
           "ci": {
-            "commitHref": "https://github.com/aydinserbest/claude-routines/commit/00547019ed736a505bbcce8941cdd7a1bd8a1365",
-            "commitHash": "00547019ed736a505bbcce8941cdd7a1bd8a1365",
-            "buildHref": "https://github.com/aydinserbest/claude-routines/actions/runs/48163499545"
+            "commitHref": "https://github.com/aydinserbest/claude-routines/commit/19d2365874a2faf26e75f4f1b09a8432f362f91d",
+            "commitHash": "19d2365874a2faf26e75f4f1b09a8432f362f91d",
+            "buildHref": "https://github.com/aydinserbest/claude-routines/actions/runs/48435686750"
           },
           "gitCommit": {
-            "shortHash": "0054701",
-            "hash": "00547019ed736a505bbcce8941cdd7a1bd8a1365",
-            "subject": "ci: test results 2026-12-07",
-            "body": "ci: test results 2026-12-07\n",
+            "shortHash": "19d2365",
+            "hash": "19d2365874a2faf26e75f4f1b09a8432f362f91d",
+            "subject": "ci: test results 2026-12-08",
+            "body": "ci: test results 2026-12-08\n",
             "author": {
               "name": "github-actions[bot]",
               "email": "github-actions[bot]@users.noreply.github.com",
-              "time": 1796683579000
+              "time": 1796764683000
             },
             "committer": {
               "name": "github-actions[bot]",
               "email": "github-actions[bot]@users.noreply.github.com",
-              "time": 1796683579000
+              "time": 1796764683000
             },
             "branch": "master"
           },
@@ -81,24 +81,24 @@
         "retries": 2,
         "metadata": {
           "ci": {
-            "commitHref": "https://github.com/aydinserbest/claude-routines/commit/00547019ed736a505bbcce8941cdd7a1bd8a1365",
-            "commitHash": "00547019ed736a505bbcce8941cdd7a1bd8a1365",
-            "buildHref": "https://github.com/aydinserbest/claude-routines/actions/runs/48163499545"
+            "commitHref": "https://github.com/aydinserbest/claude-routines/commit/19d2365874a2faf26e75f4f1b09a8432f362f91d",
+            "commitHash": "19d2365874a2faf26e75f4f1b09a8432f362f91d",
+            "buildHref": "https://github.com/aydinserbest/claude-routines/actions/runs/48435686750"
           },
           "gitCommit": {
-            "shortHash": "0054701",
-            "hash": "00547019ed736a505bbcce8941cdd7a1bd8a1365",
-            "subject": "ci: test results 2026-12-07",
-            "body": "ci: test results 2026-12-07\n",
+            "shortHash": "19d2365",
+            "hash": "19d2365874a2faf26e75f4f1b09a8432f362f91d",
+            "subject": "ci: test results 2026-12-08",
+            "body": "ci: test results 2026-12-08\n",
             "author": {
               "name": "github-actions[bot]",
               "email": "github-actions[bot]@users.noreply.github.com",
-              "time": 1796683579000
+              "time": 1796764683000
             },
             "committer": {
               "name": "github-actions[bot]",
               "email": "github-actions[bot]@users.noreply.github.com",
-              "time": 1796683579000
+              "time": 1796764683000
             },
             "branch": "master"
           },
@@ -119,24 +119,24 @@
         "retries": 2,
         "metadata": {
           "ci": {
-            "commitHref": "https://github.com/aydinserbest/claude-routines/commit/00547019ed736a505bbcce8941cdd7a1bd8a1365",
-            "commitHash": "00547019ed736a505bbcce8941cdd7a1bd8a1365",
-            "buildHref": "https://github.com/aydinserbest/claude-routines/actions/runs/48163499545"
+            "commitHref": "https://github.com/aydinserbest/claude-routines/commit/19d2365874a2faf26e75f4f1b09a8432f362f91d",
+            "commitHash": "19d2365874a2faf26e75f4f1b09a8432f362f91d",
+            "buildHref": "https://github.com/aydinserbest/claude-routines/actions/runs/48435686750"
           },
           "gitCommit": {
-            "shortHash": "0054701",
-            "hash": "00547019ed736a505bbcce8941cdd7a1bd8a1365",
-            "subject": "ci: test results 2026-12-07",
-            "body": "ci: test results 2026-12-07\n",
+            "shortHash": "19d2365",
+            "hash": "19d2365874a2faf26e75f4f1b09a8432f362f91d",
+            "subject": "ci: test results 2026-12-08",
+            "body": "ci: test results 2026-12-08\n",
             "author": {
               "name": "github-actions[bot]",
               "email": "github-actions[bot]@users.noreply.github.com",
-              "time": 1796683579000
+              "time": 1796764683000
             },
             "committer": {
               "name": "github-actions[bot]",
               "email": "github-actions[bot]@users.noreply.github.com",
-              "time": 1796683579000
+              "time": 1796764683000
             },
             "branch": "master"
           },
@@ -207,7 +207,7 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 3,
+                      "duration": 5,
                       "error": {
                         "message": "Error: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1223/chrome-headless-shell-linux64/chrome-headless-shell\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
                         "stack": "Error: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1223/chrome-headless-shell-linux64/chrome-headless-shell\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
@@ -220,7 +220,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-08T21:17:46.768Z",
+                      "startTime": "2026-12-10T00:00:18.943Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -234,7 +234,7 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 4,
+                      "duration": 3,
                       "error": {
                         "message": "Error: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1223/chrome-headless-shell-linux64/chrome-headless-shell\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
                         "stack": "Error: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1223/chrome-headless-shell-linux64/chrome-headless-shell\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
@@ -247,7 +247,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 1,
-                      "startTime": "2026-12-08T21:17:47.332Z",
+                      "startTime": "2026-12-10T00:00:19.558Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -279,7 +279,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 2,
-                      "startTime": "2026-12-08T21:17:47.924Z",
+                      "startTime": "2026-12-10T00:00:20.197Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -327,7 +327,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-08T21:17:48.508Z",
+                      "startTime": "2026-12-10T00:00:20.820Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -354,7 +354,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 1,
-                      "startTime": "2026-12-08T21:17:49.114Z",
+                      "startTime": "2026-12-10T00:00:21.445Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -386,7 +386,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 2,
-                      "startTime": "2026-12-08T21:17:49.704Z",
+                      "startTime": "2026-12-10T00:00:22.032Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -434,7 +434,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-08T21:17:50.305Z",
+                      "startTime": "2026-12-10T00:00:22.603Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -448,7 +448,7 @@
                       "workerIndex": 7,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 5,
+                      "duration": 4,
                       "error": {
                         "message": "Error: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1223/chrome-headless-shell-linux64/chrome-headless-shell\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
                         "stack": "Error: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1223/chrome-headless-shell-linux64/chrome-headless-shell\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
@@ -461,7 +461,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 1,
-                      "startTime": "2026-12-08T21:17:50.888Z",
+                      "startTime": "2026-12-10T00:00:23.231Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -493,7 +493,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 2,
-                      "startTime": "2026-12-08T21:17:51.490Z",
+                      "startTime": "2026-12-10T00:00:23.824Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -541,7 +541,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-08T21:17:52.070Z",
+                      "startTime": "2026-12-10T00:00:24.405Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -568,7 +568,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 1,
-                      "startTime": "2026-12-08T21:17:52.664Z",
+                      "startTime": "2026-12-10T00:00:24.994Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -600,7 +600,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 2,
-                      "startTime": "2026-12-08T21:17:53.281Z",
+                      "startTime": "2026-12-10T00:00:25.591Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -635,7 +635,7 @@
                       "workerIndex": 12,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 4,
+                      "duration": 5,
                       "error": {
                         "message": "Error: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/firefox-1522/firefox/firefox\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
                         "stack": "Error: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/firefox-1522/firefox/firefox\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
@@ -648,7 +648,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-08T21:17:53.888Z",
+                      "startTime": "2026-12-10T00:00:26.198Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -662,7 +662,7 @@
                       "workerIndex": 13,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 4,
+                      "duration": 3,
                       "error": {
                         "message": "Error: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/firefox-1522/firefox/firefox\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
                         "stack": "Error: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/firefox-1522/firefox/firefox\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
@@ -675,7 +675,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 1,
-                      "startTime": "2026-12-08T21:17:54.478Z",
+                      "startTime": "2026-12-10T00:00:26.802Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -707,7 +707,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 2,
-                      "startTime": "2026-12-08T21:17:55.069Z",
+                      "startTime": "2026-12-10T00:00:27.402Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -742,7 +742,7 @@
                       "workerIndex": 15,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 4,
+                      "duration": 3,
                       "error": {
                         "message": "Error: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/firefox-1522/firefox/firefox\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
                         "stack": "Error: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/firefox-1522/firefox/firefox\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
@@ -755,7 +755,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-08T21:17:55.659Z",
+                      "startTime": "2026-12-10T00:00:28.007Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -782,7 +782,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 1,
-                      "startTime": "2026-12-08T21:17:56.235Z",
+                      "startTime": "2026-12-10T00:00:28.591Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -814,7 +814,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 2,
-                      "startTime": "2026-12-08T21:17:56.835Z",
+                      "startTime": "2026-12-10T00:00:29.180Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -862,7 +862,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-08T21:17:57.429Z",
+                      "startTime": "2026-12-10T00:00:29.780Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -889,7 +889,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 1,
-                      "startTime": "2026-12-08T21:17:58.006Z",
+                      "startTime": "2026-12-10T00:00:30.357Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -921,7 +921,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 2,
-                      "startTime": "2026-12-08T21:17:58.604Z",
+                      "startTime": "2026-12-10T00:00:30.943Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -969,7 +969,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-08T21:17:59.192Z",
+                      "startTime": "2026-12-10T00:00:31.534Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -996,7 +996,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 1,
-                      "startTime": "2026-12-08T21:17:59.775Z",
+                      "startTime": "2026-12-10T00:00:32.135Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -1028,7 +1028,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 2,
-                      "startTime": "2026-12-08T21:18:00.377Z",
+                      "startTime": "2026-12-10T00:00:32.719Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -1076,7 +1076,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-08T21:18:00.972Z",
+                      "startTime": "2026-12-10T00:00:33.313Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -1090,7 +1090,7 @@
                       "workerIndex": 25,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 4,
+                      "duration": 3,
                       "error": {
                         "message": "Error: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/webkit-2287/pw_run.sh\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
                         "stack": "Error: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/webkit-2287/pw_run.sh\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
@@ -1103,7 +1103,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 1,
-                      "startTime": "2026-12-08T21:18:01.555Z",
+                      "startTime": "2026-12-10T00:00:33.888Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -1122,7 +1122,7 @@
                       "workerIndex": 26,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 5,
+                      "duration": 3,
                       "error": {
                         "message": "Error: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/webkit-2287/pw_run.sh\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
                         "stack": "Error: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/webkit-2287/pw_run.sh\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
@@ -1135,7 +1135,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 2,
-                      "startTime": "2026-12-08T21:18:02.150Z",
+                      "startTime": "2026-12-10T00:00:34.518Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -1161,8 +1161,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-08T21:17:46.192Z",
-    "duration": 16061.138000000003,
+    "startTime": "2026-12-10T00:00:18.345Z",
+    "duration": 16248.133,
     "expected": 0,
     "skipped": 0,
     "unexpected": 9,
