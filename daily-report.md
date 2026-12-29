@@ -1,19 +1,18 @@
-# Günlük Playwright Test Raporu
-**Tarih:** 2026-12-26 09:30 UTC
+# Gunluk Playwright Test Raporu
+**Tarih:** 2026-12-29 09:30 UTC
 
-## Özet
-- Toplam test: 9 (3 test x 3 tarayıcı: chromium, firefox, webkit)
-- Geçen: 0
-- Başarısız: 9
+## Ozet
+- Toplam test: 9 (3 test x chromium, firefox, webkit)
+- Gecen: 0
+- Basarisiz: 9
 
-## Sonuç
-Tüm testler başarısız oldu. Hata, test mantığından değil, ortamdan kaynaklanıyor:
+## Sonuc
+Tum testler basarisiz oldu, ancak sebep site veya test kodu degil: Playwright tarayicilari GitHub Actions ortaminda kurulu degil.
 
-`browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/...`
-("Looks like Playwright was just installed or updated" — tarayıcı dosyaları indirilmemiş.)
+Hata mesaji (sade ozet): `browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/...` (chromium, firefox ve webkit icin). Yani tarayici calistirilabilir dosyalari bulunamadi, testler hic baslamadi.
 
-Etkilenen testler: `should load successfully`, `should have a heading`, `should have a login button` (her üç tarayıcıda, yeniden denemeler dahil).
+Basarisiz testler: should load successfully, should have a heading, should have a login button (her uc tarayicida).
 
-**Olası sebep:** GitHub Actions ortamında Playwright tarayıcıları kurulmamış veya Playwright sürümü güncellendiği için önbellekteki tarayıcı sürümü uyuşmuyor. Site down olması veya selector değişikliği değil; testler sayfaya hiç ulaşamadı.
+**Olasi sebep:** Workflow'da `npx playwright install --with-deps` adimi eksik ya da Playwright surumu guncellendi ve onbellekteki tarayicilar eski kaldi. Selector degisikligi veya site down olmasi gibi bir isaret yok.
 
-**Öneri:** Workflow'da test adımından önce `npx playwright install --with-deps` çalıştırın.
+**Oneri:** GitHub Actions workflow'una testlerden once `npx playwright install --with-deps` adimini ekleyin.
